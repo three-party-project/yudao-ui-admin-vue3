@@ -1,6 +1,4 @@
 <template>
-  <doc-alert title="【营销】满减送" url="https://doc.iocoder.cn/mall/promotion-record/" />
-
   <!-- 搜索工作栏 -->
   <ContentWrap>
     <el-form
@@ -71,7 +69,7 @@
   <ContentWrap>
     <el-table v-loading="loading" :data="list" default-expand-all row-key="id">
       <el-table-column label="活动名称" prop="name" />
-      <el-table-column label="活动范围" prop="productScope" >
+      <el-table-column label="活动范围" prop="productScope">
         <template #default="scope">
           <dict-tag :type="DICT_TYPE.PROMOTION_PRODUCT_SCOPE" :value="scope.row.productScope" />
         </template>
