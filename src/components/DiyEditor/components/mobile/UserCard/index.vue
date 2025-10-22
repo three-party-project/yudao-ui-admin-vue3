@@ -5,7 +5,10 @@
         <el-avatar :size="60">
           <Icon icon="ep:avatar" :size="60" />
         </el-avatar>
-        <span class="text-18px font-bold">芋道源码</span>
+        <div class="flex items-center justify-between gap-2px">
+          <span class="text-18px font-bold">会员名称</span>
+          <Icon icon="ep:arrow-right" />
+        </div>
       </div>
       <Icon icon="tdesign:qrcode" :size="20" />
     </div>
