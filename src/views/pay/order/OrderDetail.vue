@@ -19,16 +19,16 @@
       </el-descriptions-item>
       <el-descriptions-item label="支付金额">
         <el-tag type="success" size="small">
-          ￥{{ (detailData.price! / 100.0).toFixed(2) }}
+          ￥{{ ((detailData.price ?? 0) / 100.0).toFixed(2) }}
         </el-tag>
       </el-descriptions-item>
       <el-descriptions-item label="手续费">
         <el-tag type="warning" size="small">
-          ￥{{ (detailData.channelFeePrice! / 100.0).toFixed(2) }}
+          ￥{{ ((detailData.channelFeePrice ?? 0) / 100.0).toFixed(2) }}
         </el-tag>
       </el-descriptions-item>
       <el-descriptions-item label="手续费比例">
-        {{ detailData.channelFeeRate!.toFixed(2) }}%
+        {{ (detailData.channelFeeRate ?? 0).toFixed(2) }}%
       </el-descriptions-item>
       <el-descriptions-item label="支付时间">
         {{ formatDate(detailData.successTime) }}
@@ -64,7 +64,7 @@
       <el-descriptions-item label="渠道用户">{{ detailData.channelUserId }}</el-descriptions-item>
       <el-descriptions-item label="退款金额">
         <el-tag size="small" type="danger">
-          ￥{{ (detailData.refundPrice! / 100.0).toFixed(2) }}
+          ￥{{ ((detailData.refundPrice ?? 0) / 100.0).toFixed(2) }}
         </el-tag>
       </el-descriptions-item>
       <el-descriptions-item label="通知 URL">{{ detailData.notifyUrl }}</el-descriptions-item>
